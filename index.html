@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semana 3 - HTML5</title>
+
+  <!-- Enlace correcto al CSS -->
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="site-header">
+    <h1>Mi primera página web con HTML5</h1>
+    <p>
+      Esta página demuestra el uso de
+      <strong>etiquetas semánticas</strong> y estilos con
+      <em>CSS</em>.
+    </p>
+  </header>
+
+  <!-- NAVEGACIÓN -->
+  <nav class="site-nav">
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#multimedia">Multimedia</a></li>
+      <li><a href="#listas">Listas</a></li>
+      <li><a href="#tabla">Tabla</a></li>
+      <li><a href="#formulario">Formulario</a></li>
+    </ul>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+
+    <!-- SECCIÓN INICIO -->
+    <section id="inicio" class="card">
+      <h2>Sección principal</h2>
+
+      <article>
+        <h3>Artículo</h3>
+        <p>
+          Aprendí a crear una página web utilizando HTML5 y etiquetas
+          semánticas como <strong>header</strong>, <strong>nav</strong>,
+          <strong>main</strong>, <strong>section</strong> y
+          <strong>footer</strong>.
+        </p>
+      </article>
+    </section>
+
+    <!-- SECCIÓN MULTIMEDIA -->
+    <section id="multimedia" class="card">
+      <h2>Multimedia</h2>
+
+      <h3>Imagen</h3>
+      <img
+        src="./Assets/img/sem_3.jpg"
+        alt="Imagen relacionada con desarrollo web"
+        class="media"
+      >
+
+      <h3>Video</h3>
+      <video controls class="media">
+        <source src="./Assets/video/ejemplo.mp4" type="video/mp4">
+        Tu navegador no soporta video HTML5.
+      </video>
+    </section>
+
+    <!-- SECCIÓN LISTAS -->
+    <section id="listas" class="card">
+      <h2>Listas</h2>
+
+      <h3>Lista ordenada</h3>
+      <ol>
+        <li>Crear la estructura del proyecto</li>
+        <li>Usar etiquetas semánticas</li>
+        <li>Agregar multimedia</li>
+      </ol>
+
+      <h3>Lista desordenada</h3>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS</li>
+        <li>Live Server</li>
+      </ul>
+    </section>
+
+    <!-- SECCIÓN TABLA -->
+    <section id="tabla" class="card">
+      <h2>Tabla</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Etiqueta</th>
+            <th>Función</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>&lt;header&gt;</th>
+            <td>Encabezado del sitio</td>
+          </tr>
+          <tr>
+            <th>&lt;nav&gt;</th>
+            <td>Menú de navegación</td>
+          </tr>
+          <tr>
+            <th>&lt;footer&gt;</th>
+            <td>Pie de página</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- SECCIÓN FORMULARIO -->
+    <section id="formulario" class="card">
+      <h2>Formulario</h2>
+
+      <form>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="correo">Correo:</label>
+        <input type="email" id="correo" name="correo" required>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="site-footer">
+    <p>© 2025 - Semana 3 | Proyecto HTML5</p>
+  </footer>
+
+</body>
+</html>
+
+
+
